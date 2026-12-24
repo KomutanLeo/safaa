@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Safaa – foreground service demo</title>
+<style>
+body{margin:0;background:#06241f;color:#fff;font:16px/1.5 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:20px 16px 40px}
+h1{font-size:22px;color:#f0c75e;margin:0 0 6px}
+video{display:block;width:100%;max-width:380px;margin:18px auto;border-radius:14px;background:#000}
+li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Safaa (صفاء): foreground service demo</h1>
+<p>Screen recording from a Samsung phone with Android 16, made with an earlier build of Safaa; the service is the same in the current build. Safaa separates music from speech on the phone. This takes minutes, so it runs in a foreground service that the user starts and can stop.</p>
+<video controls playsinline preload="metadata" src="hizmet-video.mp4"></video>
+<ul>
+<li><b>Media processing</b> (Android 15 and later): separates music from speech and writes the new file.</li>
+<li><b>Data sync</b> (Android 14 and earlier): the same work. In both cases the service first fetches the YouTube link that the user shared.</li>
+<li>The service stops when the work is finished or when the user taps Stop.</li>
+</ul>
+<p>Edits: contact names hidden, other apps' notifications blurred, sound removed, 41 seconds of waiting cut.</p>
+</main>
+</body>
+</html>
